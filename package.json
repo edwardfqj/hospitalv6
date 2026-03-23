@@ -1,0 +1,48 @@
+{
+  "name": "hospital-angular",
+  "version": "0.0.0",
+  "scripts": {
+    "ng": "ng",
+    "start": "ng serve",
+    "build": "ng build",
+    "watch": "ng build --watch --configuration development",
+    "test": "ng test",
+    "serve:ssr:hospital-angular": "node dist/hospital-angular/server/server.mjs"
+  },
+  "private": true,
+  "dependencies": {
+    "@angular/common": "20.3.5",
+    "@angular/compiler": "20.3.5",
+    "@angular/core": "20.3.5",
+    "@angular/forms": "20.3.5",
+    "@angular/platform-browser": "20.3.5",
+    "@angular/platform-server": "20.3.5",
+    "@angular/router": "20.3.5",
+    "@angular/ssr": "20.3.5",
+    "@tailwindcss/postcss": "^4.2.1",
+    "@tailwindcss/typography": "^0.5.19",
+    "@types/qrcode": "^1.5.6",
+    "autoprefixer": "^10.4.27",
+    "cors": "^2.8.6",
+    "express": "^5.1.0",
+    "jspdf": "^4.2.0",
+    "mysql2": "^3.19.0",
+    "postcss": "^8.5.8",
+    "qrcode": "^1.5.4",
+    "rxjs": "~7.8.0",
+    "tailwindcss": "^3.4.19",
+    "tslib": "^2.3.0",
+    "zone.js": "^0.15.1"
+  },
+  "devDependencies": {
+    "@angular/build": "20.3.5",
+    "@angular/cli": "20.3.5",
+    "@angular/compiler-cli": "20.3.5",
+    "@types/express": "^5.0.1",
+    "@types/node": "^20.17.19",
+    "jsdom": "^28.0.0",
+    "prettier": "^3.8.1",
+    "typescript": "5.8.3",
+    "vitest": "^4.0.8"
+  }
+}
